@@ -1,0 +1,10 @@
+node_modules
+.next
+.env
+.env.local
+*.log
+.DS_Store
+*.tsbuildinfo
+recordings/*
+!recordings/
+!recordings/kataar-live-demo-1min-final.mp4

@@ -1,0 +1,38 @@
+{
+  "name": "kataar",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "render:demo": "remotion render remotion/index.ts KataarDemo recordings/kataar-remotion-demo.mp4",
+    "record:demo": "node scripts/record-demo-with-voiceover.mjs",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@reactor-models/lingbot": "latest",
+    "@reactor-team/js-sdk": "^2.11.1",
+    "@reactor-team/ui": "^1.4.1",
+    "hls.js": "^1.6.0",
+    "next": "^15.5.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zustand": "^5.0.6"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.481",
+    "@remotion/renderer": "^4.0.481",
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^20.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "ffmpeg-static": "^5.3.0",
+    "openai": "^6.44.0",
+    "playwright": "^1.61.0",
+    "remotion": "^4.0.481",
+    "sharp": "^0.35.1",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.9.0",
+    "zod": "4.3.6"
+  }
+}
